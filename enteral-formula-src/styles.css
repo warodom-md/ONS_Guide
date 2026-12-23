@@ -61,3 +61,4 @@ input[type="range"]::-webkit-slider-thumb {
 @media (prefers-reduced-motion: reduce) {
   .animate-in { animation: none; }
 }
+@media (min-width: 640px) and (max-width: 1023px) { #root h1 { padding-right: 300px; } } /* room for the header buttons */
