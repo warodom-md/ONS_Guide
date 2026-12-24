@@ -1598,6 +1598,14 @@ const ENTERAL_FORMULAS = [
 // --- Update Changelog Data ---
 const changelogData = [
   {
+    version: "v1.8.2",
+    date: "December 24, 2026",
+    features: [],
+    improvements: [
+      "The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log."
+    ]
+  },
+  {
     version: "v1.8.1",
     date: "December 3, 2026",
     features: [],
@@ -1708,6 +1716,12 @@ const changelogData = [
 ];
 
 const CHANGELOG_TH = {
+  "v1.8.2": {
+    features: [],
+    improvements: [
+      "เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้"
+    ]
+  },
   "v1.8.1": {
     features: [],
     improvements: [
