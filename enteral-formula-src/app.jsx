@@ -1602,7 +1602,8 @@ const changelogData = [
     date: "December 24, 2026",
     features: [],
     improvements: [
-      "The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log."
+      "The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log.",
+      "Phones: larger text (12 px or more) and larger buttons. Tablets, computers and printed sheets are unchanged."
     ]
   },
   {
@@ -1719,7 +1720,8 @@ const CHANGELOG_TH = {
   "v1.8.2": {
     features: [],
     improvements: [
-      "เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้"
+      "เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้",
+      "บนโทรศัพท์: ตัวอักษรใหญ่ขึ้น (อย่างน้อย 12 px) และปุ่มใหญ่ขึ้น แท็บเล็ต คอมพิวเตอร์ และใบพิมพ์ ไม่เปลี่ยน"
     ]
   },
   "v1.8.1": {
