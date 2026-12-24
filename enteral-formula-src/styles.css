@@ -62,3 +62,19 @@ input[type="range"]::-webkit-slider-thumb {
   .animate-in { animation: none; }
 }
 @media (min-width: 640px) and (max-width: 1023px) { #root h1 { padding-right: 300px; } } /* room for the header buttons */
+
+/* Phones: larger text and tap targets. Sizes in app.jsx stay as they are for tablets, computers and printed sheets. */
+@media screen and (max-width: 639px) {
+  :where(body *:not(#nutrition-sheet-print *)).text-\[9px\],
+  :where(body *:not(#nutrition-sheet-print *)).text-\[10px\] { font-size: 12px; }
+  :where(body *:not(#nutrition-sheet-print *)).text-\[11px\],
+  :where(body *:not(#nutrition-sheet-print *)).text-xs { font-size: 13px; }
+  #root button { min-height: 36px; }
+  #root button:has(> svg:only-child), #root .flex-wrap > button, #root .h-\[26px\] > button { min-width: 36px; }
+  #root .flex.h-9 { height: 44px; }
+  #root .flex.h-9 button { min-width: 32px; }
+  #root .flex.h-9 select { font-size: 12px; }
+  /* filter chips: the box grows with its buttons */
+  #root .h-\[26px\] { height: auto; min-height: 40px; max-width: 100%; flex-wrap: wrap; }
+  #root .h-\[26px\] > button { height: 34px; min-height: 34px; }
+}
