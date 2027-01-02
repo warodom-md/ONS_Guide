@@ -1597,7 +1597,8 @@ const ENTERAL_FORMULAS = [
 
 // --- Update Changelog Data ---
 const changelogData = [
-  {
+  {version:"v1.8.3",date:"January 1, 2027",features:[],improvements:["The title header now has a soft colour for the app’s topic."]},
+{
     version: "v1.8.2",
     date: "December 24, 2026",
     features: [],
@@ -1716,7 +1717,7 @@ const changelogData = [
   }
 ];
 
-const CHANGELOG_TH = {
+const CHANGELOG_TH = {"v1.8.3":{features:[],improvements:["หัวข้อแอปมีพื้นสีอ่อนตามหมวดของแอปแล้ว"]},
   "v1.8.2": {
     features: [],
     improvements: [
